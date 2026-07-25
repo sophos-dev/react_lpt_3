@@ -1,0 +1,27 @@
+{
+  "homepage": "https://sophos-dev.github.io/react_lpt_3",
+  "name": "lpt3-challenge-web",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'Static app - no build needed'",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.4",
+    "express": "^4.19.2",
+    "lucide-react": "^1.26.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.5"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

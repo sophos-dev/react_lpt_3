@@ -1,0 +1,6 @@
+{
+  "name": "Les Pros de la Tech",
+  "description": "Challenge Développement Web pour Les Pros de la Tech",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
